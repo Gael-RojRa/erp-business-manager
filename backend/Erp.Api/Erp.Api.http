@@ -1,0 +1,11 @@
+@Erp.Api_HostAddress = http://localhost:5053
+
+GET {{Erp.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Erp.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
